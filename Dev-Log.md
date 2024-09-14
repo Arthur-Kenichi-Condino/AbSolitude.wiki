@@ -1,4 +1,5 @@
-2024/09/14 dev log: 
+# **2024/09/14 dev log:**
+
 currently I'm doing:
 - networking for Terrain and networking for some other variables a character/object has
 - doing DAZ morphables for character customisation and doing DAZ -> Blender -> Unity UMA
