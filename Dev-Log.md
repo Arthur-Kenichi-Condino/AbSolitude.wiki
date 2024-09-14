@@ -11,4 +11,4 @@ currently I'm doing:
 - complete the inventory system and add item drops for monsters/enemies that can be used to mutate and level up the homunculi
 - re-enable the auto-spawn system of monsters/enemies
 - continue the system of building: currently there's one placeable floor for testing
-- continue doing Wiki here and as Html with javascript in the docs folder
+- continue doing the "Wiki" here and as Html with javascript in the docs folder
