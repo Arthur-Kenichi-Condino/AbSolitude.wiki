@@ -1,4 +1,4 @@
-# **2024/09/14 dev log:**
+# **2024/09/14 dev log**
 
 currently I'm doing:
 - networking for Terrain and networking for some other variables a character/object has
