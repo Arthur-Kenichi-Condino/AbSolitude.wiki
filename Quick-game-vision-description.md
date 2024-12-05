@@ -1,0 +1,1 @@
+Randomly generated sandbox/editable world with homunculus system and combat system, which is based on attributes and skills, that has AI controlling the characters, then letting the main game focus on it being relaxing for the players; but containing stories and quests focused on ethical dilemmas.
